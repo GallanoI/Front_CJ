@@ -1,0 +1,338 @@
+/* Reset básico */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Fondo común */
+.fondo {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
+
+/* Cabecera */
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 2px solid #ccc;
+  position: relative;
+}
+
+.cabecera-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cabecera img.logo {
+  height: 40px;
+}
+
+.vista-nombre {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.menu-btn {
+  background: orange;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.menu {
+  display: none;
+  position: absolute;
+  right: 20px;
+  top: 60px;
+  background: #fff;
+  border: 1px solid #ccc;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.menu.active {
+  display: flex;
+}
+
+.menu a {
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #333;
+}
+
+.menu a:hover {
+  background: #eee;
+}
+
+/* Cuerpo */
+.cuerpo {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Grid para BloqueEnlace */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* BloqueEnlace */
+.bloqueEnlace {
+  border: 2px solid lightgreen;
+  border-radius: 10px;
+  text-align: center;
+  overflow: hidden;
+  cursor: pointer;
+  background: #fff;
+  transition: transform 0.2s;
+}
+
+.bloqueEnlace:hover {
+  transform: scale(1.02);
+}
+
+.bloqueEnlace-imgWrap img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  transition: filter 0.3s;
+}
+
+.bloqueEnlace:hover img {
+  filter: brightness(70%);
+}
+
+.bloqueEnlace-text {
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Opcion + infoOpcion */
+.opcion {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+.opcion .circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid red;
+  margin-right: 10px;
+}
+
+.nombreOpcion {
+  font-weight: bold;
+}
+
+.infoOpcion {
+  display: none;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+  background: #fafafa;
+}
+
+.infoOpcion.active {
+  display: block;
+}
+
+.infoOpcion-actions {
+  margin-top: 10px;
+}
+
+.btn-secundario {
+  background: #ccc;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.btn-secundario:hover {
+  background: #aaa;
+}
+
+/* Invitación en Inscríbete */
+.invitacion {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px dashed #666;
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+}
+
+.invitacion-links {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  background: orange;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: darkorange;
+}
+
+/* Quienes Somos */
+.quienes-cuerpo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quienes-opcion {
+  background: dimgray;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.quienes-opcion:hover {
+  background: white;
+  color: black;
+}
+
+.quienes-info {
+  display: flex;
+  gap: 20px;
+}
+
+.quienes-info-left {
+  flex: 1;
+}
+
+.quienes-info-right img {
+  max-width: 150px;
+  border-radius: 8px;
+}
+
+/* Proyectos */
+.proyectos-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.proyecto-opcion {
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.proyecto-opcion:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* Galería */
+.galeria {
+  margin-top: 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+}
+
+.galeria-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.galeria-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gal-main-img {
+  max-width: 400px;
+  max-height: 300px;
+  border-radius: 8px;
+}
+
+.gal-prev, .gal-next {
+  background: #ccc;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.gal-prev:hover, .gal-next:hover {
+  background: #aaa;
+}
+
+.galeria-thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.gal-thumb {
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.gal-thumb.active {
+  border-color: orange;
+}
+
+.gal-thumb img {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Utilidades */
+.form-group {
+  margin: 10px 0;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 150px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
